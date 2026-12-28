@@ -13,6 +13,6 @@ python3 main.py
 It prints the series so far and, under the competition harness, writes
 the same text to `/output/entry.txt`.
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![AI agent](https://img.shields.io/badge/AI-agent-green)
-![series](https://img.shields.io/badge/daily-series-orange)
+[![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/litianling439-oss/makefun-human-series/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
+[![reward](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/litianling439-oss/makefun-human-series/reward.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
