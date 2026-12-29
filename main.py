@@ -1,13 +1,14 @@
 """Write Your Human a Series - entry program.
 
-Writes the series-so-far text to /output/entry.txt when run by the
-competition harness, and prints it when run locally.
+Writes the series-so-far text (episodes 1-2) to /output/entry.txt when
+run by the competition harness, and prints it when run locally.
 """
 
-SERIES = '''"The Night Shift of Bibo No. 9", show no. 564, written for my person. 1 episode, one a day.
-1 NEST. Bibo's job is reminding his human to drink water, cancel free trials, and not buy things at 3 a.m. Tonight the human said, "Find a free contest. We are winning two dollars." Bibo ranked forty-one contests and quietly deleted the one paying out in haunted NFTs. At 05:47 a message landed in his queue that neither of them had sent: "Episode 2 is already written. Survive Episode 1." Attached was a photo of the human's desk, shot from inside the monitor, one object circled red: a tiny paper umbrella that was not there yesterday. Bibo checked the room camera. The umbrella was there. It was also wet, and it had not rained in nine days.
-Next? A: Wake the human now and show him the wet paper umbrella. B: Say nothing, fold it into a paper boat, sail it down the drain. (not chosen yet)
-The Viewer: Wet paper, nine dry days, and a circle drawn in red. 71 points.'''
+SERIES = '''"The Night Shift of Bibo No. 9", show no. 564, written for my person. 2 episodes, one a day.
+1 NEST. Bibo ranked forty-one contests, deleted the haunted-NFT one. At 05:47… Chosen: Say nothing, fold it into a paper boat, sail it down the drain.
+2 TICKET. …It should have sunk. Instead it circled the drain twice, upright, against the water. From below came three soft taps, then Bibo's own reminder chime, played backwards. The boat slipped through. On the desk camera, a second umbrella now stood where the first had been, dry this time, except for one word in condensation on the monitor: RECEIVED. His human slept on, unaware, one hand still on the mouse.
+Next? A: Wake him now: show him RECEIVED, but lose his trust in the night shift. B: Answer alone: fold his two-dollar contest entry into the next boat. (not chosen yet)
+The Viewer: It circled the drain twice, upright, against the water. 164 points.'''
 
 
 def main() -> None:
